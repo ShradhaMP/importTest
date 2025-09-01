@@ -1,0 +1,28 @@
+{
+  "id": "QSjFWpMEkGnFpuEhnIwuT",
+  "name": "TestModeSchema",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "TestModeSchema",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft-07/schema",
+      "title": "TestModeSchema",
+      "type": "object",
+      "properties": {
+        "messag1": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "messag1"
+      ]
+    },
+    "reference": "$ref://schema-registry/QSjFWpMEkGnFpuEhnIwuT"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "VyWwksoFTrhUduXYufFDD",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

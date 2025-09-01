@@ -1,0 +1,102 @@
+{
+  "id": "pVgbIoZyWolodnuvighEa",
+  "name": "TerminateEmployee",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "TerminateEmployee",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "TerminateEmployee",
+      "type": "object",
+      "properties": {
+        "tenantId": {
+          "type": "integer"
+        },
+        "legalEntityId": {
+          "type": "integer"
+        },
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "terminationEffectiveDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "2025-03-18T09:07:25.845Z"
+          ]
+        },
+        "clientCode": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "locationNumber": {
+          "type": "number",
+          "default": 0,
+          "examples": [
+            0
+          ]
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "firstName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "lastName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "employeeTerminationCode": {
+          "type": "number",
+          "default": 0,
+          "examples": [
+            0
+          ]
+        },
+        "locationName": {
+          "type": "string"
+        },
+        "jobTitle": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "posProvider_EmployeeUID",
+        "terminationEffectiveDate",
+        "clientCode",
+        "locationNumber",
+        "payrollProvider_EmployeeUID",
+        "firstName",
+        "lastName",
+        "employeeTerminationCode",
+        "locationName",
+        "jobTitle"
+      ]
+    },
+    "reference": "$ref://schema-registry/pVgbIoZyWolodnuvighEa"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "LlwIxVLDuICPleBVUWMPm",
+  "name": "PaycorHasMoreResults",
+  "content": {
+    "name": "PaycorHasMoreResults",
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "hasMoreResults": {
+          "type": "boolean"
+        },
+        "continuationToken": {
+          "type": "string"
+        },
+        "additionalResultsURL": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "hasMoreResults"
+      ],
+      "title": "PaycorHasMoreResults"
+    },
+    "schemaSource": "file",
+    "reference": "$ref://schema-registry/LlwIxVLDuICPleBVUWMPm"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "uOTKGxkGymSYdaKWQeoCK",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

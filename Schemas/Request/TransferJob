@@ -1,0 +1,83 @@
+{
+  "id": "qPxWzYjrZwUFUvWTSccao",
+  "name": "TransferJob",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "TransferJob",
+      "type": "object",
+      "properties": {
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "firstName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "lastName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "locationNumber": {
+          "type": "number",
+          "default": 0,
+          "examples": [
+            0
+          ]
+        },
+        "jobInfo": {
+          "type": "object",
+          "properties": {
+            "jobCode": {
+              "type": "number",
+              "default": 0,
+              "examples": [
+                0
+              ]
+            },
+            "payRate": {
+              "type": "number",
+              "default": 0,
+              "examples": [
+                0
+              ]
+            },
+            "eventEffectiveDate": {
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2025-04-14T12:20:46.635Z"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "name": "TransferJob",
+    "schemaSource": "file",
+    "reference": "$ref://schema-registry/qPxWzYjrZwUFUvWTSccao"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

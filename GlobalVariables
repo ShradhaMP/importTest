@@ -1,0 +1,208 @@
+{
+  "vnTFKesVGudGjiDlVkwpr": {
+    "id": "vnTFKesVGudGjiDlVkwpr",
+    "appId": "LRaSRYtkcDkEWooHyNIcy",
+    "userId": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "name": "Rosnet",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "createdTime": "2025-09-01T09:54:48.641Z",
+    "lastModifiedBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "lastModified": "2025-09-01T09:54:48.641Z",
+    "variables": [
+      {
+        "id": "fOPwTFMVHLoEwsMTFvQhA",
+        "type": "string",
+        "name": "apiHost",
+        "enabled": true,
+        "defaultValue": "wfmt-api.rosnetqa.com",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "vHMyzojyNIfzhjpvOKaUj",
+        "globalVariableType": ""
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  },
+  "nWTfyEEudMBSwaFngbwvf": {
+    "id": "nWTfyEEudMBSwaFngbwvf",
+    "appId": "LRaSRYtkcDkEWooHyNIcy",
+    "userId": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "name": "Paycor",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "createdTime": "2025-09-01T09:54:48.652Z",
+    "lastModifiedBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "lastModified": "2025-09-01T09:54:48.652Z",
+    "variables": [
+      {
+        "id": "mIafMABveAfHlyAcGoGjT",
+        "type": "string",
+        "name": "apiHost",
+        "enabled": true,
+        "defaultValue": "apis-quarterly.paycor.com",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "jmOMfiDqHQPVFLIDgqFAG",
+        "globalVariableType": ""
+      },
+      {
+        "id": "TALXfgXLKfLdCsExMNDCx",
+        "type": "string",
+        "name": "apimKey",
+        "enabled": true,
+        "defaultValue": "7043349f429d4f609810afdc4327b3e6",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "jmOMfiDqHQPVFLIDgqFAG",
+        "globalVariableType": ""
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  },
+  "HdAtwSHFXYSiCgjpQVQQu": {
+    "id": "HdAtwSHFXYSiCgjpQVQQu",
+    "appId": "LRaSRYtkcDkEWooHyNIcy",
+    "userId": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "name": "NewRelic",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "createdTime": "2025-09-01T09:54:48.672Z",
+    "lastModifiedBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "lastModified": "2025-09-01T09:54:48.672Z",
+    "variables": [
+      {
+        "id": "KAuasZTXCQLXJFjwyFbkR",
+        "type": "string",
+        "name": "host",
+        "enabled": true,
+        "defaultValue": "log-quarterly.paycor.com",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "JIJuDajQdUyoPwKzpmJUb",
+        "globalVariableType": ""
+      },
+      {
+        "id": "eJYPYPAENvcOSrSXOgAtT",
+        "type": "secret",
+        "name": "key",
+        "enabled": true,
+        "defaultValue": "9La6Bb9Yb9Rb6Nn8Fc9Tc4Wu3Hu9Sd8Hy7Ai3We",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "JIJuDajQdUyoPwKzpmJUb",
+        "globalVariableType": ""
+      },
+      {
+        "id": "gdXeqHNttGzhHNZJydQOF",
+        "type": "string",
+        "name": "loggingLevel",
+        "enabled": true,
+        "defaultValue": "ERROR",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "JIJuDajQdUyoPwKzpmJUb",
+        "globalVariableType": ""
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  },
+  "TYmWfhnKdrrdfnvLDSHet": {
+    "id": "TYmWfhnKdrrdfnvLDSHet",
+    "appId": "LRaSRYtkcDkEWooHyNIcy",
+    "userId": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "name": "Context",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "createdTime": "2025-09-01T09:54:48.664Z",
+    "lastModifiedBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "lastModified": "2025-09-01T09:54:48.664Z",
+    "variables": [
+      {
+        "id": "FcegdFNguLxTOcrpiRirc",
+        "type": "string",
+        "name": "app",
+        "enabled": true,
+        "defaultValue": "4f1bfec8-e5c2-44b7-b2c9-cfe5dc7104ff",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "rEYopyWsInblxMyuiNIum",
+        "globalVariableType": ""
+      },
+      {
+        "id": "bAqxffbdqnabEXzgzpnbI",
+        "type": "string",
+        "name": "env",
+        "enabled": true,
+        "defaultValue": "Quarterly",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "rEYopyWsInblxMyuiNIum",
+        "globalVariableType": ""
+      },
+      {
+        "id": "wjXGsnCvlQJpXXbbpQdtc",
+        "type": "boolean",
+        "name": "testMode",
+        "enabled": true,
+        "defaultValue": "true",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "rEYopyWsInblxMyuiNIum",
+        "globalVariableType": ""
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  },
+  "RQsuZNvUInznDoiZWobAB": {
+    "id": "RQsuZNvUInznDoiZWobAB",
+    "appId": "LRaSRYtkcDkEWooHyNIcy",
+    "userId": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "name": "Pins",
+    "enabled": true,
+    "globalVariableType": null,
+    "description": null,
+    "createdBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "createdTime": "2025-09-01T09:54:48.681Z",
+    "lastModifiedBy": "eb020419-2a98-48d7-b624-28c8f6cf5369",
+    "lastModified": "2025-09-01T09:54:48.681Z",
+    "variables": [
+      {
+        "id": "fOvDbCqrQkhSFGMcKoUjD",
+        "type": "string",
+        "name": "host",
+        "enabled": true,
+        "defaultValue": "apim-paycor-dev-eus.azure-api.net",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "ctPPXsivIwrphAkLYnrRB",
+        "globalVariableType": ""
+      },
+      {
+        "id": "FtLgLdbQEMsxqygLHWnOq",
+        "type": "secret",
+        "name": "apimKey",
+        "enabled": true,
+        "defaultValue": "759691ff3cc14128a1c8c28b8f25bd8b",
+        "scope": "Deployment",
+        "description": "",
+        "groupId": "ctPPXsivIwrphAkLYnrRB",
+        "globalVariableType": ""
+      }
+    ],
+    "version": "0.0.1",
+    "gitEnabled": true
+  }
+}

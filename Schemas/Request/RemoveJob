@@ -1,0 +1,96 @@
+{
+  "id": "icjAWXInKwMoWKuHBQyNc",
+  "name": "RemoveJob",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "RemoveJob",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "RemoveJob",
+      "type": "object",
+      "properties": {
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "firstName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "lastName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "jobInfo": {
+          "type": "object",
+          "properties": {
+            "jobCode": {
+              "type": "number",
+              "default": 0,
+              "examples": [
+                0
+              ]
+            },
+            "payRate": {
+              "type": "number",
+              "default": 0,
+              "examples": [
+                0
+              ]
+            },
+            "eventEffectiveDate": {
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2025-04-01T07:24:04.397Z"
+              ]
+            }
+          },
+          "required": [
+            "jobCode",
+            "payRate",
+            "eventEffectiveDate"
+          ]
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "locationNumber": {
+          "type": "number",
+          "default": 0,
+          "examples": [
+            0
+          ]
+        }
+      },
+      "required": [
+        "posProvider_EmployeeUID",
+        "firstName",
+        "lastName",
+        "jobInfo",
+        "payrollProvider_EmployeeUID",
+        "locationNumber"
+      ]
+    },
+    "reference": "$ref://schema-registry/icjAWXInKwMoWKuHBQyNc"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

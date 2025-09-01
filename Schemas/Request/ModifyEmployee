@@ -1,0 +1,130 @@
+{
+  "id": "pAvVrDnzMeuuVyRGKprNk",
+  "name": "ModifyEmployee",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "ModifyEmployee",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ModifyEmployee",
+      "type": "object",
+      "properties": {
+        "tenantId": {
+          "type": "integer"
+        },
+        "legalEntityId": {
+          "type": "integer"
+        },
+        "eventType": {
+          "type": "string"
+        },
+        "clientCode": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "firstName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "lastName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "locationNumber": {
+          "type": "number"
+        },
+        "updateDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "emailId": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "dob": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "ssn": {
+          "type": "string",
+          "masked": true
+        },
+        "alohaMagCardOnly": {
+          "type": "boolean",
+          "default": ""
+        },
+        "terminationEffectiveDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "employeeTerminationCode": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string"
+        },
+        "reHireDate": {
+          "type": "string"
+        },
+        "payRate": {
+          "type": "number"
+        },
+        "locationName": {
+          "type": "string"
+        },
+        "jobTitle": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "clientCode",
+        "firstName",
+        "lastName",
+        "payrollProvider_EmployeeUID",
+        "posProvider_EmployeeUID"
+      ]
+    },
+    "reference": "$ref://schema-registry/pAvVrDnzMeuuVyRGKprNk"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

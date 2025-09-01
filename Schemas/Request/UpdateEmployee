@@ -1,0 +1,80 @@
+{
+  "id": "sghmtWDWlfgmzLhMHRIcP",
+  "name": "UpdateEmployee",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "UpdateEmployee",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "UpdateEmployee",
+      "type": "object",
+      "properties": {
+        "clientCode": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "firstName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "lastName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "locationNumber": {
+          "type": "number"
+        },
+        "updateDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        },
+        "emailId": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        }
+      },
+      "required": [
+        "clientCode",
+        "payrollProvider_EmployeeUID",
+        "posProvider_EmployeeUID",
+        "locationNumber"
+      ]
+    },
+    "reference": "$ref://schema-registry/sghmtWDWlfgmzLhMHRIcP"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

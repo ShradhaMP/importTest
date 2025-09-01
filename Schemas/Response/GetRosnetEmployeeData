@@ -1,0 +1,1259 @@
+{
+  "id": "OZzForXsFPNYXogYvpzRS",
+  "name": "GetRosnetEmployeeData",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "GetRosnetEmployeeData",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "GetRosnetEmployeeData",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "address1": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "address2": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "address3": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "address4": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "approved": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "bohPassword": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "bohUser": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "birthDate": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1990-01-01T00:00:00Z"
+                ]
+              },
+              "city": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "country": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "county": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "custom": {
+                "type": "object",
+                "properties": {
+                  "customField1": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  },
+                  "customField2": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  },
+                  "customField3": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  },
+                  "customField4": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  },
+                  "customField5": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  }
+                },
+                "required": [
+                  "customField1",
+                  "customField2",
+                  "customField3",
+                  "customField4",
+                  "customField5"
+                ]
+              },
+              "disability": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "driversLicenseExpiration": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1899-01-01T00:00:00Z"
+                ]
+              },
+              "emailAddress": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "emergencyContact": {
+                "type": "object",
+                "properties": {
+                  "contactAddress1": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactAddress2": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactCity": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactName": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactPhone1": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactPhone2": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactPostalCode": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "contactRelation": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "NA"
+                    ]
+                  },
+                  "contactState": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  }
+                },
+                "required": [
+                  "contactAddress1",
+                  "contactAddress2",
+                  "contactCity",
+                  "contactName",
+                  "contactPhone1",
+                  "contactPhone2",
+                  "contactPostalCode",
+                  "contactRelation",
+                  "contactState"
+                ]
+              },
+              "employeeID": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "employeeUniqueID": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "c2a043a4-2997-4f47-ab38-ef7b38fe240b"
+                ]
+              },
+              "ethnic": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "ethnicNumber": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "fohMagcardPassword": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "firstName": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "Ruchita"
+                ]
+              },
+              "fixedDriverFee": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "formerName": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "gender": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "hireDate": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1899-01-01T00:00:00Z"
+                ]
+              },
+              "homeSiteID": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "157,11192"
+                ]
+              },
+              "i9": {
+                "type": "object",
+                "properties": {
+                  "alienAuthorizationDate": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "alienNumber": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9CheckedBy": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9CheckedByTitle": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9CitizenshipStatus": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "NotAvailable"
+                    ]
+                  },
+                  "i9Completed": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "i9DocumentNumberA": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9DocumentNumberA1": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9DocumentNumberB": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9DocumentNumberC": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9DocumentTitleA": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "Blank"
+                    ]
+                  },
+                  "i9DocumentTitleB": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "Blank"
+                    ]
+                  },
+                  "i9DocumentTitleC": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "Blank"
+                    ]
+                  },
+                  "i9ExpirationDateA": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "i9ExpirationDateA1": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "i9ExpirationDateB": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "i9ExpirationDateC": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "i9IssuingAuthorityA": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9IssuingAuthorityB": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "i9IssuingAuthorityC": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  }
+                },
+                "required": [
+                  "alienAuthorizationDate",
+                  "alienNumber",
+                  "i9CheckedBy",
+                  "i9CheckedByTitle",
+                  "i9CitizenshipStatus",
+                  "i9Completed",
+                  "i9DocumentNumberA",
+                  "i9DocumentNumberA1",
+                  "i9DocumentNumberB",
+                  "i9DocumentNumberC",
+                  "i9DocumentTitleA",
+                  "i9DocumentTitleB",
+                  "i9DocumentTitleC",
+                  "i9ExpirationDateA",
+                  "i9ExpirationDateA1",
+                  "i9ExpirationDateB",
+                  "i9ExpirationDateC",
+                  "i9IssuingAuthorityA",
+                  "i9IssuingAuthorityB",
+                  "i9IssuingAuthorityC"
+                ]
+              },
+              "insuranceExpiration": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1899-01-01T00:00:00Z"
+                ]
+              },
+              "jobs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "accessLevelNumber": {
+                      "type": "number",
+                      "default": 0,
+                      "examples": [
+                        1
+                      ]
+                    },
+                    "endDate": {
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "9999-12-31T23:59:59.9999999"
+                      ]
+                    },
+                    "jobCodeNumber": {
+                      "type": "number",
+                      "default": 0,
+                      "examples": [
+                        1
+                      ]
+                    },
+                    "jobName": {
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "Crew"
+                      ]
+                    },
+                    "payRate": {
+                      "type": "number",
+                      "default": 0,
+                      "examples": [
+                        0
+                      ]
+                    },
+                    "performanceRating": {
+                      "type": "null",
+                      "default": null,
+                      "examples": [
+                        null
+                      ]
+                    },
+                    "performanceRatingNumber": {
+                      "type": "number",
+                      "default": 0,
+                      "examples": [
+                        0
+                      ]
+                    },
+                    "primary": {
+                      "type": "boolean",
+                      "default": false,
+                      "examples": [
+                        false
+                      ]
+                    },
+                    "rateReason": {
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "BumpBidUp"
+                      ]
+                    },
+                    "startDate": {
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "2024-04-24T00:00:00Z"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "accessLevelNumber",
+                    "endDate",
+                    "jobCodeNumber",
+                    "jobName",
+                    "payRate",
+                    "performanceRating",
+                    "performanceRatingNumber",
+                    "primary",
+                    "rateReason",
+                    "startDate"
+                  ]
+                }
+              },
+              "k4": {
+                "type": "object",
+                "properties": {
+                  "k4AllowanceRate": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "NA"
+                    ]
+                  },
+                  "k4ExemptFromWithholding": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "k4NumberAllowances": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "k4Withholding": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  }
+                },
+                "required": [
+                  "k4AllowanceRate",
+                  "k4ExemptFromWithholding",
+                  "k4NumberAllowances",
+                  "k4Withholding"
+                ]
+              },
+              "languagePreference": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "English"
+                ]
+              },
+              "lastName": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "Aila"
+                ]
+              },
+              "marital": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "middleName": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "mileageFee": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "pos": {
+                "type": "object",
+                "properties": {
+                  "alohaExportID": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1c7f3f60-"
+                    ]
+                  },
+                  "alohaMagCardOnly": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "alohaNickname": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "Ruchita"
+                    ]
+                  },
+                  "alohaQwerty": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "alohaSecurityLevel": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "0"
+                    ]
+                  },
+                  "alohaTermCode": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "0"
+                    ]
+                  },
+                  "doNotImportTimeClockPunches": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "posCode": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "109"
+                    ]
+                  }
+                },
+                "required": [
+                  "alohaExportID",
+                  "alohaMagCardOnly",
+                  "alohaNickname",
+                  "alohaQwerty",
+                  "alohaSecurityLevel",
+                  "alohaTermCode",
+                  "doNotImportTimeClockPunches",
+                  "posCode"
+                ]
+              },
+              "percentDriverFee": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "phone1": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "phone2": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "postalCode": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "referral": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "referralNumber": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "ssn": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "559811302"
+                ]
+              },
+              "seniorityDate": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "1899-01-01T00:00:00Z"
+                ]
+              },
+              "spouseName": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "state": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "status": {
+                "type": "object",
+                "properties": {
+                  "employmentReason": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "NewHire"
+                    ]
+                  },
+                  "employmentStatus": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "active"
+                    ]
+                  },
+                  "exempt": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "fullTime": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      true
+                    ]
+                  },
+                  "inactiveDate": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "jobTitle": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "jobTitleNumber": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "lastDay": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "2024-04-24T00:00:00Z"
+                    ]
+                  },
+                  "nationalInsuranceNumber": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "payrollCode": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "rehire": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "rehireDate": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "2024-04-24T00:00:00Z"
+                    ]
+                  },
+                  "returnDay": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "salaried": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "statusReportingDate": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "terminationDate": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "terminationExplanation": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  },
+                  "transferStore": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "vacationPayPercentage": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "None"
+                    ]
+                  },
+                  "waiveMealBreak": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "waivePenaltyHour": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "willingToMove": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "workPermitExpiration": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "1899-01-01T00:00:00Z"
+                    ]
+                  },
+                  "workPermitNumber": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      ""
+                    ]
+                  }
+                },
+                "required": [
+                  "employmentReason",
+                  "employmentStatus",
+                  "exempt",
+                  "fullTime",
+                  "inactiveDate",
+                  "jobTitle",
+                  "jobTitleNumber",
+                  "lastDay",
+                  "nationalInsuranceNumber",
+                  "payrollCode",
+                  "rehire",
+                  "rehireDate",
+                  "returnDay",
+                  "salaried",
+                  "statusReportingDate",
+                  "terminationDate",
+                  "terminationExplanation",
+                  "transferStore",
+                  "vacationPayPercentage",
+                  "waiveMealBreak",
+                  "waivePenaltyHour",
+                  "willingToMove",
+                  "workPermitExpiration",
+                  "workPermitNumber"
+                ]
+              },
+              "systemAccess": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "tax": {
+                "type": "object",
+                "properties": {
+                  "additionalFedTax": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "additionalProvTax": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "numberDependents": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "personalTaxCredit": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "provinceExempt": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "taxIdentifier": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  }
+                },
+                "required": [
+                  "additionalFedTax",
+                  "additionalProvTax",
+                  "numberDependents",
+                  "personalTaxCredit",
+                  "provinceExempt",
+                  "taxIdentifier"
+                ]
+              },
+              "temporaryBOHPassword": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  ""
+                ]
+              },
+              "thumbScannerClockIn": {
+                "type": "boolean",
+                "default": false,
+                "examples": [
+                  false
+                ]
+              },
+              "thumbScannerLogin": {
+                "type": "boolean",
+                "default": false,
+                "examples": [
+                  false
+                ]
+              },
+              "veteran": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              },
+              "veteranNumber": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "w4": {
+                "type": "object",
+                "properties": {
+                  "localAdditionalAmount": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "localAllowances": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "localTaxCode1": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "localTaxCode1Number": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "localTaxCode2": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "localTaxCode2Number": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "localTaxCode3": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "localTaxCode3Number": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "localTaxCode4": {
+                    "type": "null",
+                    "default": null,
+                    "examples": [
+                      null
+                    ]
+                  },
+                  "localTaxCode4Number": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "w4ExemptFromWitholding": {
+                    "type": "boolean",
+                    "default": false,
+                    "examples": [
+                      false
+                    ]
+                  },
+                  "w4FederalAdditionalAmount": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "w4FederalAllowances": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "w4FederalMaritalStatus": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "NA"
+                    ]
+                  },
+                  "w4StateAdditionalAmount": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "w4StateAllowances": {
+                    "type": "number",
+                    "default": 0,
+                    "examples": [
+                      0
+                    ]
+                  },
+                  "w4StateFilingStatus": {
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "NA"
+                    ]
+                  }
+                },
+                "required": [
+                  "localAdditionalAmount",
+                  "localAllowances",
+                  "localTaxCode1",
+                  "localTaxCode1Number",
+                  "localTaxCode2",
+                  "localTaxCode2Number",
+                  "localTaxCode3",
+                  "localTaxCode3Number",
+                  "localTaxCode4",
+                  "localTaxCode4Number",
+                  "w4ExemptFromWitholding",
+                  "w4FederalAdditionalAmount",
+                  "w4FederalAllowances",
+                  "w4FederalMaritalStatus",
+                  "w4StateAdditionalAmount",
+                  "w4StateAllowances",
+                  "w4StateFilingStatus"
+                ]
+              },
+              "wotcValidation": {
+                "type": "null",
+                "default": null,
+                "examples": [
+                  null
+                ]
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "title"
+      ]
+    },
+    "reference": "$ref://schema-registry/OZzForXsFPNYXogYvpzRS"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "HZKEJmQDhSHjfjwnfqhAO",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

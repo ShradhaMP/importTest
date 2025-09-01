@@ -1,0 +1,29 @@
+{
+  "id": "cgflFAZacVPvERpSHWuaL",
+  "name": "ClientCode",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "ClientCode",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ClientCode",
+      "type": "object",
+      "properties": {
+        "clientCode": {
+          "type": "array",
+          "items": {}
+        }
+      },
+      "required": [
+        "clientCode"
+      ]
+    },
+    "reference": "$ref://schema-registry/cgflFAZacVPvERpSHWuaL"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "uOTKGxkGymSYdaKWQeoCK",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

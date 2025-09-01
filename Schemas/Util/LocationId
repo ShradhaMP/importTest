@@ -1,0 +1,36 @@
+{
+  "id": "HbpuhQKqykZcYMNlGIXhD",
+  "name": "LocationId",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "LocationId",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "LocationId",
+      "type": "object",
+      "properties": {
+        "legalEntityId": {
+          "type": "number"
+        },
+        "locationId": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            ""
+          ]
+        }
+      },
+      "required": [
+        "locationId",
+        "legalEntityId"
+      ]
+    },
+    "reference": "$ref://schema-registry/HbpuhQKqykZcYMNlGIXhD"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "uOTKGxkGymSYdaKWQeoCK",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

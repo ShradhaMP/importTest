@@ -1,0 +1,31 @@
+{
+  "id": "jfigJzyoCLIGGaFydBDqT",
+  "name": "LocationIdList",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "LocationIdList",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "LocationIdList",
+      "type": "object",
+      "properties": {
+        "locationIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "locationIds"
+      ]
+    },
+    "reference": "$ref://schema-registry/jfigJzyoCLIGGaFydBDqT"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "uOTKGxkGymSYdaKWQeoCK",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

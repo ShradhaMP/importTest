@@ -1,0 +1,63 @@
+{
+  "id": "sjeCgjqFgYosPktOBnKAD",
+  "name": "InstanceRecord",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "InstanceRecord",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "InstanceRecord",
+      "type": "object",
+      "properties": {
+        "InstanceRecordEntityList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "instanceRecordId": {
+                "type": "string"
+              },
+              "instanceId": {
+                "type": "string"
+              },
+              "configRecordId": {
+                "type": "string"
+              },
+              "instanceScopeId": {
+                "type": "string"
+              },
+              "toValue": {
+                "type": "string"
+              },
+              "isDefaultRecord": {
+                "type": "boolean"
+              },
+              "isDeleted": {
+                "type": "boolean"
+              },
+              "recordName": {
+                "type": "string"
+              },
+              "fromValue": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "property"
+            ],
+            "property_new": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "reference": "$ref://schema-registry/sjeCgjqFgYosPktOBnKAD"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "uOTKGxkGymSYdaKWQeoCK",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

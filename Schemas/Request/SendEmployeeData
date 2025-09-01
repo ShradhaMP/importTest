@@ -1,0 +1,146 @@
+{
+  "id": "yTNynUZRIKxRVyUMWlavx",
+  "name": "SendEmployeeData",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "SendEmployeeData",
+      "type": "object",
+      "properties": {
+        "eventEffectiveDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "2025-03-22T07:38:02.930Z"
+          ]
+        },
+        "jobInfo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "jobCode": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "payRate": {
+                "type": "number",
+                "default": 0,
+                "examples": [
+                  0
+                ]
+              },
+              "eventEffectiveDate": {
+                "type": "string",
+                "default": "",
+                "examples": [
+                  "2025-03-22T07:38:02.930Z"
+                ]
+              }
+            }
+          }
+        },
+        "clientCode": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "firstName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "lastName": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "ssn": {
+          "type": "string",
+          "examples": [
+            "string"
+          ],
+          "masked": true
+        },
+        "dob": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "2025-03-22T07:38:02.930Z"
+          ]
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "locationNumber": {
+          "type": "number"
+        },
+        "insertDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "2025-03-22T07:38:02.930Z"
+          ]
+        },
+        "updateDate": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "2025-03-22T07:38:02.930Z"
+          ]
+        },
+        "emailId": {
+          "type": "string",
+          "default": "",
+          "examples": [
+            "string"
+          ]
+        },
+        "alohaMagCardOnly": {
+          "type": "boolean",
+          "default": false,
+          "examples": [
+            true
+          ]
+        }
+      },
+      "required": [
+        "clientCode",
+        "payrollProvider_EmployeeUID",
+        "posProvider_EmployeeUID",
+        "firstName",
+        "lastName",
+        "ssn"
+      ]
+    },
+    "name": "SendEmployeeData",
+    "schemaSource": "file",
+    "reference": "$ref://schema-registry/yTNynUZRIKxRVyUMWlavx"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

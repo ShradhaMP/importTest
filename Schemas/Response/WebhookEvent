@@ -1,0 +1,73 @@
+{
+  "id": "YRMuTEFPSoKqJEztGFOUW",
+  "name": "WebhookEvent",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "WebhookEvent",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "WebhookEvent",
+      "type": "object",
+      "properties": {
+        "EventType": {
+          "type": "string",
+          "default": ""
+        },
+        "EventId": {
+          "type": "string",
+          "default": ""
+        },
+        "TenantId": {
+          "type": "integer",
+          "default": 0
+        },
+        "LegalEntityId": {
+          "type": "integer",
+          "default": 0
+        },
+        "ItemId": {
+          "type": "string",
+          "default": ""
+        },
+        "ExtendedProperties": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "Resource": {
+          "type": "object",
+          "properties": {
+            "Id": {
+              "type": "string",
+              "default": ""
+            },
+            "Url": {
+              "type": "string",
+              "default": ""
+            }
+          },
+          "required": [
+            "Id",
+            "Url"
+          ]
+        }
+      },
+      "required": [
+        "EventType",
+        "EventId",
+        "ItemId",
+        "ExtendedProperties",
+        "Resource",
+        "TenantId",
+        "LegalEntityId"
+      ]
+    },
+    "reference": "$ref://schema-registry/YRMuTEFPSoKqJEztGFOUW"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "HZKEJmQDhSHjfjwnfqhAO",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

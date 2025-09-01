@@ -1,0 +1,45 @@
+{
+  "id": "pKzwkuxHZHquXJOtmbCVH",
+  "name": "EventProcessDetails",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "EventProcessDetails",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "EventProcessDetails",
+      "type": "object",
+      "default": {},
+      "examples": [
+        {
+          "EmployeeId": "",
+          "legalEntity": 0,
+          "tenantId": 0
+        }
+      ],
+      "properties": {
+        "tenantId": {
+          "type": "integer"
+        },
+        "legalEntityId": {
+          "type": "integer"
+        },
+        "employeeId": {
+          "type": "string"
+        },
+        "eventType": {
+          "type": "string"
+        },
+        "eventId": {
+          "type": "string"
+        }
+      }
+    },
+    "reference": "$ref://schema-registry/pKzwkuxHZHquXJOtmbCVH"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "OzTIaOxGIbWNgNZPTKMkB",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

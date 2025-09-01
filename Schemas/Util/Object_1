@@ -1,0 +1,15 @@
+{
+  "id": "XkenGsqdzHvnFhcEzPjvo",
+  "name": "Object_1",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "Object_1",
+    "schemaSource": "file",
+    "reference": "$ref://schema-registry/XkenGsqdzHvnFhcEzPjvo"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "uOTKGxkGymSYdaKWQeoCK",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

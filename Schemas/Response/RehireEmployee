@@ -1,0 +1,114 @@
+{
+  "id": "BXlvQWegehRRFDjbDlhnv",
+  "name": "RehireEmployee",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "name": "RehireEmployee",
+    "schemaSource": "file",
+    "content": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "RehireEmployee",
+      "type": "object",
+      "properties": {
+        "tenantId": {
+          "type": "integer"
+        },
+        "legalEntityId": {
+          "type": "integer"
+        },
+        "firstName": {
+          "type": "string",
+          "default": ""
+        },
+        "lastName": {
+          "type": "string",
+          "default": ""
+        },
+        "clientCode": {
+          "type": "string",
+          "default": ""
+        },
+        "ssn": {
+          "type": "string",
+          "masked": true
+        },
+        "insertDate": {
+          "type": "string",
+          "default": ""
+        },
+        "updateDate": {
+          "type": "string",
+          "default": ""
+        },
+        "payrollProvider_EmployeeUID": {
+          "type": "string",
+          "default": ""
+        },
+        "posProvider_EmployeeUID": {
+          "type": "string",
+          "default": ""
+        },
+        "locationNumber": {
+          "type": "number",
+          "default": 0
+        },
+        "oldLocationNumber": {
+          "type": "number",
+          "default": 0
+        },
+        "rehireIntoDifferentLocationFlag": {
+          "type": "boolean",
+          "default": false
+        },
+        "jobInfo": {
+          "type": "array",
+          "items": [
+            {
+              "type": "object",
+              "properties": {
+                "jobCode": {
+                  "type": "number",
+                  "default": 0
+                },
+                "payRate": {
+                  "type": "number",
+                  "default": 0
+                },
+                "eventEffectiveDate": {
+                  "type": "string",
+                  "default": ""
+                }
+              },
+              "required": [
+                "jobCode",
+                "payRate",
+                "eventEffectiveDate"
+              ]
+            }
+          ]
+        },
+        "email": {
+          "type": "string"
+        },
+        "dob": {
+          "type": "string"
+        },
+        "jobTitle": {
+          "type": "string"
+        },
+        "locationName": {
+          "type": "string"
+        },
+        "alohaMagCardOnly": {
+          "type": "boolean"
+        }
+      }
+    },
+    "reference": "$ref://schema-registry/BXlvQWegehRRFDjbDlhnv"
+  },
+  "appId": "LRaSRYtkcDkEWooHyNIcy",
+  "folderId": "HZKEJmQDhSHjfjwnfqhAO",
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}
